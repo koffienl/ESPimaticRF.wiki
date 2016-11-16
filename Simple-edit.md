@@ -1,0 +1,2 @@
+If you want to edit some files on the SPIFFS, you can load a simple editor. Go to http://esp-ip/edit.html and select a editable file in the menu (.html or .json) simply save the file by pressing ALT-S.  
+Note: you can't edit GZIP'ed files
