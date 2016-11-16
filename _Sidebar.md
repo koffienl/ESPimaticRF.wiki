@@ -9,5 +9,5 @@
     * [Simple file upload](https://github.com/koffienl/ESPimaticRF/wiki/Simple-file-upload)
     * [Simple firmware update](https://github.com/koffienl/ESPimaticRF/wiki/Simple-firmware-update)
     * [Format SPIFFS](https://github.com/koffienl/ESPimaticRF/wiki/Format-SPIFFS)
-    * [Simple edit]https://github.com/koffienl/ESPimaticRF/wiki/Simple-edit)
+    * [Simple edit](https://github.com/koffienl/ESPimaticRF/wiki/Simple-edit)
 * [Simple API](https://github.com/koffienl/ESPimaticRF/wiki/Simple-API)
