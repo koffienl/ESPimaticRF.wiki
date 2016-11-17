@@ -6,6 +6,7 @@
     * [Connecting RF 433 Mhz hardware to ESP8266](https://github.com/koffienl/ESPimaticRF/wiki/Connecting-RF-433-Mhz-hardware-to-ESP8266)
 * Using
     * [Blacklisting and whitelisting](https://github.com/koffienl/ESPimaticRF/wiki/Blacklisting-and-whitelisting)
+    * [Problems & Errors](https://github.com/koffienl/ESPimaticRF/wiki/Problems-&-Errors)
 * Unlisted pages
     * [Simple file upload](https://github.com/koffienl/ESPimaticRF/wiki/Simple-file-upload)
     * [Simple firmware update](https://github.com/koffienl/ESPimaticRF/wiki/Simple-firmware-update)
